@@ -1,0 +1,47 @@
+{
+  "as_of": "2026-07-07",
+  "tickers": [
+    "AAPL",
+    "MSFT",
+    "NVDA",
+    "XOM",
+    "CVX",
+    "JNJ",
+    "PFE",
+    "UNH",
+    "JPM",
+    "BAC",
+    "GS",
+    "PG",
+    "KO"
+  ],
+  "n_holdings": 13,
+  "benchmark": "^GSPC",
+  "trading_days": 751,
+  "date_range": [
+    "2023-07-10",
+    "2026-07-07"
+  ],
+  "risk_free_rate": 0.0372,
+  "portfolio_annual_return_pct": 23.55,
+  "portfolio_annual_vol_pct": 12.31,
+  "benchmark_annual_return_pct": 20.91,
+  "sharpe_ratio": 1.611,
+  "var_95_1day_pct": 1.04,
+  "var_95_1day_usd_per_100k": 1039.0,
+  "max_drawdown_pct": -14.94,
+  "high_corr_pairs_gt_0.85": [],
+  "avg_pairwise_corr": 0.167,
+  "sector_weights_pct": {
+    "Technology": 23.1,
+    "Energy": 15.4,
+    "Healthcare": 23.1,
+    "Financials": 23.1,
+    "Consumer": 15.4
+  },
+  "figures": [
+    "correlation_heatmap.png",
+    "cumulative_returns.png",
+    "drawdown.png"
+  ]
+}
